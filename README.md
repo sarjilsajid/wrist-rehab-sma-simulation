@@ -35,6 +35,8 @@ desired trajectory ──► AAN controller ──► SMA actuator model ──�
 | Kinematics | `src/continuum_kinematics.m` | Constant-curvature model of the 80 mm continuum segment (curvature and tip position) |
 | Metrics | `src/calculate_metrics.m` | RMSE, steady-state error, overshoot, settling time, response time, peak assist torque |
 | Simulink | `create_simulink_model.m`, `sma_wrist_rehabilitation_model.slx` | Architecture-level Simulink model of the same control loop |
+| CAD model | `cad/wrist-rehab-sleeve.stl` | Fusion 360 model of the sleeve – opens in 3D on GitHub |
+
 
 ## Results
 
