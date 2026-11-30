@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# MATLAB generated files
+*.asv
+*.mat
+*.slxc
+slprj/
+*_html_files/
+*.autosave
